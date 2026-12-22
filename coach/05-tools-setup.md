@@ -9,7 +9,7 @@ You don't need everything on day one. Install in this order, and stop when you h
 | 1 | Loot filter | Hides junk on the ground | Before you play |
 | 2 | In-game Build Planner | Shows your guide inside the game | Before you play |
 | 3 | Exiled Exchange 2 | Price-checks the item under your cursor | From Act 3 or so |
-| 4 | Path of Building 2 | Tests changes to your build | When you want to compare gear |
+| 4 | Path of Building 2 | Sends your whole character to the coach, and tests changes to your build | As soon as you have a character |
 | 5 | poe.ninja and poe2db | Prices and item facts, in the browser | Any time |
 
 ## 1. Loot filter
@@ -66,10 +66,7 @@ Pick your league in the settings the first time you use it. Settings are stored 
 
 Path of Building works out damage and defence without risking your character.
 
-1. Download the installer from the [official releases page](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/releases).
-2. Open **Import/Export Build**.
-3. Import your character, or paste a build code from a guide.
-4. To share a build here, generate a code on the same screen and paste it into the chat.
+The steps to install it, import your character and send the coach your build are in `07-path-of-building.md`.
 
 Path of Building 2 is a separate program from the Path of Exile 1 version, and their builds don't mix. Version 0.27.0 (20 December 2026) can also open and save in-game `.build` files.
 

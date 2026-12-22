@@ -32,17 +32,8 @@ Before committing, check four things on the page:
 - For the written advice, paste the section you're on, or send a screenshot of the tab.
 - No bulk scraping. The two buttons already give clean data, and there is no need for a script.
 
-## Install Path of Building 2
+## Put the guide in the game (do this first)
 
-1. Go to the official releases page only: https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/releases
-2. Take the installer, or the portable zip if you'd rather not install.
-3. Don't use search ads or "download PoB2" sites. Copies carrying malware are a known risk for popular game tools.
-
-PoB2 is a different program from the Path of Exile 1 version, and builds don't carry across.
-
-## Import and export, step by step
-
-**A. Guide into the game (do this first)**
 1. Download the `.build` file.
 2. Put it in `Documents\My Games\Path of Exile 2\BuildPlanner`. If Windows syncs Documents, look under `OneDrive\Documents\...`. Or run:
    ```
@@ -51,26 +42,9 @@ PoB2 is a different program from the Path of Exile 1 version, and builds don't c
    This checks the file first and won't replace an existing one unless you add `--force`.
 3. In game, open the Passive Skill Tree, click **Build Planner** at the top left, and pick the guide.
 
-**B. Guide into PoB2**
-1. Copy the PoB code or a share link (pobb.in, poe.ninja, maxroll, pob.codes, poe2db).
-2. In PoB2 press **New**, then **Import/Export Build**.
-3. Paste under *To import a build, enter URL or code here*, choose **Import to a new build**, press **Import**.
+## Path of Building 2
 
-Only have a `.build`? Put it in the BuildPlanner folder, then in PoB2's **In-game build planner** section use **Import Tree** and **Import Skills**.
-
-**C. Your character into PoB2**
-1. New build > **Import/Export Build** > **Character Import** > **Authorize with Path of Exile**. Your browser opens the official site. Sign in only there.
-2. Pick your league and character.
-3. Press **Passive Tree and Jewels**, then **Items and Skills**.
-4. Save. Repeat whenever you want a fresh comparison.
-
-**D. PoB2 to Claude**
-1. **Import/Export Build** > **Build Sharing** > **Generate** > **Copy**.
-2. Paste the code in chat, or save it as a `.txt` file and attach it. A file is safer, because a cut-off code can't be read.
-
-**E. PoB2 to the game**
-
-**Import/Export Build** > **In-game build planner** > choose the tree, skill set and item set > **Export Selected Sets**. **Export All Loadouts** writes one file per stage. PoB2 does this conversion, not our tool, because it needs the game's id tables.
+Everything about it is in `07-path-of-building.md`: installing it, importing your character, importing a guide, sending the coach your whole character, and comparing the two.
 
 ## The helper tool
 

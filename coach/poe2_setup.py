@@ -25,7 +25,8 @@ INSTRUCTIONS = "PASTE-INTO-INSTRUCTIONS.txt"
 ALL_IN_ONE = "ALL-IN-ONE.md"
 INSTRUCTION_LIMIT = 8000
 NEEDED = ["01-campaign-walkthrough.md", "02-beginner-basics.md", "03-builds.md",
-          "04-prices-and-trading.md", "05-tools-setup.md", "06-guide-cards.md", TEMPLATE,
+          "04-prices-and-trading.md", "05-tools-setup.md", "06-guide-cards.md",
+          "07-path-of-building.md", TEMPLATE,
           "poe2_build.py", "poe2_item.py", "poe2_price.py"]
 CLASSES = ["Warrior", "Ranger", "Witch", "Sorceress", "Mercenary", "Monk", "Huntress", "Druid",
            "Duelist", "Shadow"]

@@ -56,7 +56,7 @@ Pick **one**.
 7. Turn on the tools: click your name, then **Settings > Capabilities**. Switch on **Code execution and file creation** (it may be called **Create and edit files**). If you see a switch for **web search**, turn it on too.
 8. Have a Build File from Step 2? Upload it here too, so every chat can use it. If it's refused, open it in Notepad, copy everything, and paste it into your first chat instead.
 
-✅ **You should see** at least 11 files in the project, from `01-campaign-walkthrough` to `poe2_setup`.
+✅ **You should see** at least 12 files in the project, from `01-campaign-walkthrough` to `poe2_setup`.
 
 *If Claude refuses the files that end in `.py`, upload the rest. The coach still works, but it reads builds and items by eye.*
 
@@ -92,7 +92,7 @@ No copy yet? See [README](README.md#put-it-on-your-own-github-optional) first, t
 2. Open the project's settings and find the instructions. Paste in everything from `PASTE-INTO-INSTRUCTIONS`, then save.
 3. Add the files from the `coach` folder to the project. ChatGPT takes 10 at a time, so do it in two goes. Add your Build File too, if you have one.
 
-✅ **You should see** at least 11 files in the project.
+✅ **You should see** at least 12 files in the project.
 
 **Free plan?** It allows 5 files per project, so use 3C instead.
 
@@ -137,6 +137,22 @@ No guide yet? Write `help me pick`. No character yet? Write `not made yet`.
 
 ❌ **It named the wrong guide, or an old patch such as 0.5?** Tell it: `Wrong version. Here is the Build File.` Then attach the file.
 
+### Already playing? Send your whole character
+
+One code gives the coach all your gear, gems and passives, so you don't have to copy items one by one. It comes from **Path of Building 2**, a free planner.
+
+1. Install it from the [official releases page](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/releases) only.
+2. Open it, press **New**, then **Import/Export Build**. Under **Character Import**, press **Authorize with Path of Exile**. Sign in on the official site within 60 seconds.
+3. Press **Start** if you see it, then pick your league and character. Press **Passive Tree and Jewels**, then **Items and Skills**.
+4. Under **Build Sharing**, press **Generate**, then **Copy**.
+5. Paste the code in your chat with `Check my build`. If it gets cut off, save it as a text file and attach that.
+
+✅ **You should see** your level, gear and skills read back, then the 3 fixes that matter most.
+
+**Stuck, or want to import a guide too?** See the [full Path of Building 2 guide](coach/07-path-of-building.md).
+
+Do it again whenever your gear or passives have changed a lot. Not on a computer that can run it? Send a screenshot of your character screen (press `C`) instead.
+
 ### Quick test
 
 Ask: `Without searching the web, which of my files covers Freythorn, and what do I get there?`
@@ -168,7 +184,8 @@ Not on Windows, or no Build File? Skip this. The coach will tell you what to pic
 | Hover an item, press `Ctrl+C`, paste it | Wear it, check its price, or break it down |
 | `45x Exalted Orb, 3 divine` | What it's worth |
 | `I keep dying to Count Geonor` | The fix, starting with the cheapest |
-| `Check my build` with a Path of Building code | What's different from your guide, most important first. (Path of Building is a free planner. Ask `Help me get my build code`) |
+| `Check my build` with a Path of Building code | What's different from your guide, most important first. See [Send your whole character](#already-playing-send-your-whole-character) |
+| `Export my build` | The steps to get that code |
 | A screenshot | It reads it |
 | `Save` | Your updated character file |
 

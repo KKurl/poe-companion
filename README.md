@@ -5,6 +5,7 @@ A Path of Exile 2 coach for complete beginners. It runs inside Claude, ChatGPT, 
 - **Follows your build.** Give it a Mobalytics link and it coaches you on that exact guide.
 - **Holds your hand** through Acts 1 to 6, one step at a time.
 - **Checks your items and prices.** Copy an item in the game and paste it.
+- **Reads your whole character.** Export it from [Path of Building 2](coach/07-path-of-building.md) and get the 3 fixes that matter most.
 - **Handles several characters**, each with its own guide.
 
 ## 👉 New here? Open [START-HERE.md](START-HERE.md)
@@ -18,6 +19,7 @@ No coding. About 10 minutes.
 | `START-HERE.md` | Setup, step by step |
 | `PASTE-INTO-INSTRUCTIONS.txt` | Paste this into your AI project's instructions |
 | `coach/` | Upload everything in here to your AI project |
+| `coach/07-path-of-building.md` | Import and export with Path of Building 2, step by step |
 | `ALL-IN-ONE.md` | The same knowledge in one file, for apps that take few files |
 | `AGENTS.md`, `CLAUDE.md`, `GEMINI.md` | For coding agents. You can ignore them |
 
