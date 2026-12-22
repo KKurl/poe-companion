@@ -1,0 +1,17 @@
+{
+  "name": "Synthetic Slam Guide",
+  "author": "poe-companion tests",
+  "description": "SYNTHETIC test data that follows the official .build format. <red>{Not a real build.}",
+  "ascendancy": "Warrior1",
+  "passives": ["strength89", {"id": "strength90", "level_interval": [10, 100], "weapon_set": 1, "additional_text": "Allocate <b>{Strength}"}],
+  "skills": [
+    {"id": "Metadata/Items/Gems/SkillGemRollingSlam", "level_interval": [1, 100],
+     "support_skills": ["Metadata/Items/Gems/SupportGemRage", {"id": "Metadata/Items/Gems/SupportGemFirePenetration", "level_interval": 20}]},
+    "Metadata/Items/Gems/SkillGemEarthquake"
+  ],
+  "inventory_slots": [
+    {"inventory_id": "Weapon1", "level_interval": [1, 30], "additional_text": "<m>{<red>{Highest physical damage}}\nStrength"},
+    {"inventory_id": "Weapon1", "level_interval": [31, 100], "unique_name": "Synthetic Crusher"},
+    {"inventory_id": "Flask1", "slot_x": 2, "additional_text": "Freeze immunity charm"}
+  ]
+}

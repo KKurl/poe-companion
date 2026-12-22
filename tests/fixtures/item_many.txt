@@ -1,0 +1,84 @@
+Item Class: Two Hand Maces
+Rarity: Magic
+Crackling Temple Maul of the Brute
+--------
+Physical Damage: 35-72
+Lightning Damage: 1-50 (lightning)
+Critical Hit Chance: 5.00%
+Attacks per Second: 1.20
+--------
+Requires: Level 28, 57 (augmented) Str
+--------
+Item Level: 32
+--------
+{ Prefix Modifier "Crackling" (Tier: 7) — Damage, Elemental, Lightning, Attack }
+Adds 1(1-4) to 50(46-66) Lightning Damage
+{ Suffix Modifier "of the Brute" (Tier: 8) — Attribute }
++8(5-8) to Strength
+
+Item Class: Boots
+Rarity: Rare
+Dunerunner Sandals
+--------
+Energy Shield: 58
+--------
+Requires: 78 (unmet) Intelligence
+--------
+Item Level: 68
+--------
+Unidentified
+
+Item Class: Uncut Skill Gems
+Rarity: Currency
+Uncut Skill Gem (Level 19)
+--------
+Creates a Skill Gem or Level an existing gem to level 19
+--------
+Right Click to engrave a Skill Gem.
+
+Item Class: Rings
+Rarity: Magic
+Sapphire Ring
+--------
+Item Level: 54
+--------
+{ Implicit Modifier — Elemental, Cold, Resistance }
++23(20-30)% to Cold Resistance
+--------
+Unidentified (Tier 4)
+
+Item Class: Waystones
+Rarity: Rare
+Blasted Control
+Waystone (Tier 16)
+--------
+Monster Level: 80
+Revives Available: 0 (augmented)
+Pack Size: +20% (augmented)
+Magic Monsters: +30% (augmented)
+Rare Monsters: +71% (augmented)
+Waystone Drop Chance: +90% (augmented)
+Item Rarity: +17% (augmented)
+Monster Rarity: +32% (augmented)
+Item Rarity: +17% (augmented)
+Monster Effectiveness: +45% (augmented)
+--------
+Item Level: 79
+--------
+{ Prefix Modifier "Painful" (Tier: 1) }
+30(26-30)% increased Monster Damage
+{ Prefix Modifier "Enduring" (Tier: 1) }
+Monsters are Armoured
+{ Prefix Modifier "Slowing" (Tier: 1) }
+Players are periodically Cursed with Temporal Chains — Unscalable Value
+{ Suffix Modifier "of the Unwavering" (Tier: 1) }
+Monsters have 71(70-79)% increased Ailment Threshold
+Monsters have 72(70-79)% increased Stun Threshold
+{ Suffix Modifier "of Drought" (Tier: 1) }
+Players gain 33(35-30)% reduced Flask Charges
+{ Suffix Modifier "of Shattering" (Tier: 1) }
+Monsters Break Armour equal to 36(30-45)% of Physical Damage dealt
+--------
+Can be used in a Map Device, allowing you to enter a Map. Waystones can only be used once.
+--------
+Corrupted

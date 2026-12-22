@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
+# never commit logins
+.env
+*.token
+*cookie*
+*poesessid*
+# your characters and their guide files stay on your computer
+character-*.md
+!character-TEMPLATE.md
+coach/guide-*
+coach/*.txt
+coach/*.build

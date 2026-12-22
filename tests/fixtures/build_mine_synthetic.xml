@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SYNTHETIC test data. Hand-written to match the save format in PoB2's source; not a real or playable build. -->
+<PathOfBuilding2>
+	<Build targetVersion="0_1" viewMode="IMPORT" level="24" className="Warrior" ascendClassName="None" mainSocketGroup="1" characterLevelAutoMode="false">
+		<PlayerStat stat="AverageDamage" value="310.5"/>
+		<PlayerStat stat="TotalDPS" value="402.25"/>
+		<PlayerStat stat="Life" value="612"/>
+		<PlayerStat stat="Mana" value="98"/>
+		<PlayerStat stat="Spirit" value="30"/>
+		<PlayerStat stat="FireResist" value="41"/>
+		<PlayerStat stat="ColdResist" value="12"/>
+		<PlayerStat stat="LightningResist" value="-3"/>
+		<PlayerStat stat="ChaosResist" value="0"/>
+		<PlayerStat stat="TotalEHP" value="1450.75"/>
+		<PlayerStat stat="NetLifeRegen" value="inf"/>
+	</Build>
+	<Items activeItemSet="1" weaponSet="1" showStatDifferences="true">
+		<Item id="1">
+Rarity: RARE
+Doom Batter
+Forge Maul
+Unique ID: 0000
+Item Level: 22
+Quality: 10
+Sockets: S
+Rune: None
+LevelReq: 20
+Implicits: 0
+{prefix}{range:0.5}(20-30)% increased Physical Damage
+{suffix}+12 to Strength
+		</Item>
+		<Item id="2">
+Rarity: MAGIC
+Sturdy Iron Belt of the Seal
+Item Level: 15
+Implicits: 1
+{enchant}+5 to maximum Life
++10% to Cold Resistance
+Corrupted
+		</Item>
+		<ItemSet id="1" title="Default" weaponSet="1">
+			<Slot name="Weapon 1" itemId="1" itemPbURL=""/>
+			<Slot name="Belt" itemId="2" itemPbURL=""/>
+			<Slot name="Ring 1" itemId="0" itemPbURL=""/>
+			<RuneSlot slotName="Weapon 1 Rune 1" runeName="None"/>
+		</ItemSet>
+	</Items>
+	<Notes>^7First character. ^xE05030Bought the belt on trade.</Notes>
+	<Skills activeSkillSet="1" defaultGemQuality="0">
+		<SkillSet id="1" title="Default">
+			<Skill enabled="true" includeInFullDPS="false" label="" mainActiveSkill="1" set1="true" set2="true">
+				<Gem nameSpec="Rolling Slam" skillId="RollingSlamPlayer" gemId="Metadata/Items/Gems/SkillGemRollingSlam" variantId="RollingSlam" level="6" quality="0" enabled="true" count="1"/>
+				<Gem nameSpec="Rage I" skillId="SupportRagePlayer" gemId="Metadata/Items/Gems/SupportGemRage" variantId="RageSupport" level="1" quality="0" enabled="true" count="1"/>
+			</Skill>
+			<Skill enabled="true" label="" mainActiveSkill="1">
+				<Gem nameSpec="Earthquake" skillId="EarthquakePlayer" gemId="Metadata/Items/Gems/SkillGemEarthquake" level="5" quality="0" enabled="true" count="1"/>
+			</Skill>
+			<Skill enabled="true" label="" mainActiveSkill="1" removed="true" removedSource="Item:9:Old Helm">
+				<Gem nameSpec="Ghost Skill" skillId="Ghost" level="1" quality="0" enabled="true"/>
+			</Skill>
+		</SkillSet>
+	</Skills>
+	<Tree activeSpec="1">
+		<Spec title="Default" treeVersion="1_0" classId="6" ascendClassId="0" nodes="100,101,102,103,900" masteryEffects="">
+			<URL>https://www.pathofexile.com/passive-skill-tree/</URL>
+			<WeaponSet1 nodes="103"/>
+			<Sockets/>
+		</Spec>
+	</Tree>
+</PathOfBuilding2>

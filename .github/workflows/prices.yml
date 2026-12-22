@@ -1,0 +1,41 @@
+name: Update prices
+
+# Saves poe.ninja prices to coach/prices.json so the assistant can read them offline.
+# poe.ninja refreshes PoE2 prices about once an hour. Every 6 hours is plenty here.
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write # needed to commit coach/prices.json, nothing else is granted
+
+concurrency:
+  group: update-prices
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+
+      - name: Fetch prices
+        env:
+          # poe.ninja asks for a contact in the User-Agent. The repo link is enough.
+          POE2_CONTACT: ${{ github.server_url }}/${{ github.repository }}
+        run: python3 coach/poe2_price.py update
+
+      - name: Commit if changed
+        run: |
+          git add coach/prices.json
+          if git diff --cached --quiet; then
+            echo "No price changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update prices"
+          git pull --rebase
+          git push

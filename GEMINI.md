@@ -1,0 +1,2 @@
+@./AGENTS.md
+@./PASTE-INTO-INSTRUCTIONS.txt

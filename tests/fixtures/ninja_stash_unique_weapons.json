@@ -1,0 +1,64 @@
+{
+  "core": {
+    "items": [
+      {
+        "id": "divine",
+        "name": "Divine Orb"
+      },
+      {
+        "id": "exalted",
+        "name": "Exalted Orb"
+      },
+      {
+        "id": "chaos",
+        "name": "Chaos Orb"
+      }
+    ],
+    "rates": {
+      "exalted": 300,
+      "chaos": 24.6
+    },
+    "primary": "divine",
+    "secondary": "chaos"
+  },
+  "lines": [
+    {
+      "id": 730,
+      "name": "Runeseeker's Call",
+      "baseType": "Runic Fork",
+      "primaryValue": 335.4,
+      "listingCount": 32,
+      "corrupted": false,
+      "levelRequired": 90,
+      "detailsId": "runeseekers-call-runic-fork"
+    },
+    {
+      "id": 729,
+      "name": "Runeseeker's Call",
+      "baseType": "Runemastered Runic Fork",
+      "primaryValue": 320.0,
+      "listingCount": 19,
+      "corrupted": false,
+      "levelRequired": 84,
+      "detailsId": "runeseekers-call-runemastered-runic-fork"
+    },
+    {
+      "id": 843,
+      "name": "Makoto",
+      "baseType": "Cursed Blade",
+      "primaryValue": 6.0,
+      "listingCount": 146,
+      "corrupted": false,
+      "levelRequired": 65,
+      "detailsId": "makoto-cursed-blade"
+    },
+    {
+      "id": 999,
+      "name": "Test Relic Blade",
+      "baseType": "Cursed Blade",
+      "primaryValue": 50.0,
+      "listingCount": 2,
+      "corrupted": false
+    }
+  ]
+}

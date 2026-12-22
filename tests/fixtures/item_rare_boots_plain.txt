@@ -1,0 +1,25 @@
+Item Class: Boots
+Rarity: Rare
+Test Stride
+Dunerunner Sandals
+--------
+Quality: +20% (augmented)
+Energy Shield: 120 (augmented)
+--------
+Requires: Level 65, 78 (unmet) Int
+--------
+Sockets: S S
+--------
+Item Level: 79
+--------
+12% increased Armour, Evasion and Energy Shield (rune)
+--------
++95 to maximum Life
+30% increased Movement Speed
++38% to Fire Resistance
++35% to Cold Resistance
++18% to Chaos Resistance (desecrated)
+--------
+Corrupted
+--------
+Note: ~price 5 exalted

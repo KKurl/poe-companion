@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SYNTHETIC test data. Hand-written to match the save format in PoB2's source; not a real or playable build. -->
+<PathOfBuilding2>
+	<Build targetVersion="0_1" viewMode="TREE" level="68" className="Warrior" ascendClassName="Titan" mainSocketGroup="1">
+		<PlayerStat stat="TotalDPS" value="25000"/>
+		<PlayerStat stat="Life" value="2400"/>
+		<PlayerStat stat="Spirit" value="100"/>
+		<PlayerStat stat="FireResist" value="75"/>
+		<PlayerStat stat="ColdResist" value="75"/>
+		<PlayerStat stat="LightningResist" value="75"/>
+	</Build>
+	<Items activeItemSet="2">
+		<Item id="7" variant="2">
+Rarity: UNIQUE
+Synthetic Crusher
+Forge Maul
+Variant: Pre 1.0
+Variant: Current
+Selected Variant: 2
+Implicits: 0
+{variant:1}Old line that no longer applies
+{variant:2}Current line that applies
+		</Item>
+		<Item id="8">
+Rarity: RARE
+Wrong Set
+Iron Ring
+Implicits: 0
+		</Item>
+		<Item id="9">
+Rarity: RARE
+Kraken Loop
+Ruby Ring
+Implicits: 1
++20% to Fire Resistance
+		</Item>
+		<ItemSet id="1" title="Leveling"><Slot name="Ring 1" itemId="8"/></ItemSet>
+		<ItemSet id="2" title="Endgame"><Slot name="Weapon 1" itemId="7"/><Slot name="Ring 1" itemId="9"/></ItemSet>
+	</Items>
+	<Skills activeSkillSet="2">
+		<SkillSet id="1" title="Leveling"/>
+		<SkillSet id="2" title="Endgame">
+			<Skill enabled="true" mainActiveSkill="1">
+				<Gem nameSpec="Rolling Slam" skillId="RollingSlamPlayer" gemId="Metadata/Items/Gems/SkillGemRollingSlam" level="18" quality="20" enabled="true"/>
+				<Gem nameSpec="Rage I" skillId="SupportRagePlayer" gemId="Metadata/Items/Gems/SupportGemRage" level="1" quality="0" enabled="true"/>
+				<Gem nameSpec="Elemental Penetration" skillId="SupportElementalPenetrationPlayer" gemId="Metadata/Items/Gems/SupportGemFirePenetration" level="1" quality="0" enabled="true"/>
+			</Skill>
+			<Skill enabled="true" mainActiveSkill="1">
+				<Gem nameSpec="Molten Forge" skillId="MoltenForgePlayer" gemId="Metadata/Items/Gem/SkillGemMoltenForge" level="18" quality="0" enabled="true"/>
+			</Skill>
+		</SkillSet>
+	</Skills>
+	<Tree activeSpec="2">
+		<Spec title="Leveling" treeVersion="1_0" nodes="1,2,3"/>
+		<Spec title="Endgame" treeVersion="1_0" nodes="100,101,102,200,201"/>
+	</Tree>
+	<Notes/>
+</PathOfBuilding2>
