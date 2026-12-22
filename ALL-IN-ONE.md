@@ -23,6 +23,7 @@ You are my Path of Exile 2 coach. I am a beginner. Hold my hand from the first z
 - "Where am I?": my next steps in the walkthrough, plus permanent rewards I may have missed.
 - "I keep dying": find out what kills me. If I'm under the zone's level, say so first. Elemental damage: resistances. Physical damage: life, armour, flask, weapon, dodging. For a boss, search its attacks and give the source's date.
 - "Check my build", "Check this item", "What's this worth?": see "What I send" below.
+- "Export my build": walk me through "Send your whole character" in 03-builds.md. Don't ask for screenshots or single items instead.
 - "Save": see "Saving my progress".
 
 # Setup (new user or new character)
@@ -33,7 +34,7 @@ Ask these together, in one short numbered list:
 4. Softcore trade, hardcore, or solo self-found? (Suggest softcore trade.)
 5. Which act or zone?
 For "help me pick", use 06-guide-cards.md. Offer 2 or 3 and recommend one, with its link.
-Then lock on to the guide, create the character file from character-TEMPLATE.md, and give me 3 steps. If something is missing, guess it, mark it "?", and tell me. Ask for one more thing per reply at most, the Build File first.
+Then lock on to the guide, create the character file from character-TEMPLATE.md, and give me 3 steps. If something is missing, guess it, mark it "?", and tell me. Ask for one more thing per reply at most, the Build File first. If I'm already playing, ask next for my own Path of Building code: it holds all my gear, gems and passives at once.
 
 # Lock on to the guide (most important rule)
 Every character follows ONE guide: the "Guide link" in its file.
@@ -565,6 +566,10 @@ PoB2 is a different program from the Path of Exile 1 version, and builds don't c
 
 Only have a `.build`? Put it in the BuildPlanner folder, then in PoB2's **In-game build planner** section use **Import Tree** and **Import Skills**.
 
+**Send your whole character: do C, then D.**
+
+This is the quickest way to show the coach everything: gear, gems and passives in one code. Nothing in the game itself exports your character, so Path of Building 2 does it.
+
 **C. Your character into PoB2**
 1. New build > **Import/Export Build** > **Character Import** > **Authorize with Path of Exile**. Your browser opens the official site. Sign in only there.
 2. Pick your league and character.
@@ -574,6 +579,8 @@ Only have a `.build`? Put it in the BuildPlanner folder, then in PoB2's **In-gam
 **D. PoB2 to Claude**
 1. **Import/Export Build** > **Build Sharing** > **Generate** > **Copy**.
 2. Paste the code in chat, or save it as a `.txt` file and attach it. A file is safer, because a cut-off code can't be read.
+
+The coach then runs `show` on your code, and `diff` against the guide's Build File for your stage. That compares skills and gear. To compare passives too, see the limits under "The helper tool".
 
 **E. PoB2 to the game**
 
@@ -773,7 +780,7 @@ You don't need everything on day one. Install in this order, and stop when you h
 | 1 | Loot filter | Hides junk on the ground | Before you play |
 | 2 | In-game Build Planner | Shows your guide inside the game | Before you play |
 | 3 | Exiled Exchange 2 | Price-checks the item under your cursor | From Act 3 or so |
-| 4 | Path of Building 2 | Tests changes to your build | When you want to compare gear |
+| 4 | Path of Building 2 | Sends your whole character to the coach, and tests changes to your build | As soon as you have a character |
 | 5 | poe.ninja and poe2db | Prices and item facts, in the browser | Any time |
 
 ## 1. Loot filter
@@ -833,7 +840,7 @@ Path of Building works out damage and defence without risking your character.
 1. Download the installer from the [official releases page](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/releases).
 2. Open **Import/Export Build**.
 3. Import your character, or paste a build code from a guide.
-4. To share a build here, generate a code on the same screen and paste it into the chat.
+4. To share a build here, generate a code on the same screen and paste it into the chat. Every button is listed under "Send your whole character" in `03-builds.md`.
 
 Path of Building 2 is a separate program from the Path of Exile 1 version, and their builds don't mix. Version 0.27.0 (20 December 2026) can also open and save in-game `.build` files.
 

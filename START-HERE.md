@@ -137,6 +137,20 @@ No guide yet? Write `help me pick`. No character yet? Write `not made yet`.
 
 ❌ **It named the wrong guide, or an old patch such as 0.5?** Tell it: `Wrong version. Here is the Build File.` Then attach the file.
 
+### Already playing? Send your whole character
+
+One code gives the coach all your gear, gems and passives, so you don't have to copy items one by one. It comes from **Path of Building 2**, a free planner.
+
+1. Install it from the [official releases page](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/releases) only.
+2. Open it, press **New**, then **Import/Export Build**. Under **Character Import**, press **Authorize with Path of Exile** and sign in on the official site.
+3. Pick your league and character. Press **Passive Tree and Jewels**, then **Items and Skills**.
+4. Under **Build Sharing**, press **Generate**, then **Copy**.
+5. Paste the code in your chat with `Check my build`. If the code gets cut off, save it as a text file and attach that.
+
+✅ **You should see** your level, gear and skills read back, then the 3 fixes that matter most.
+
+Do it again whenever your gear or passives have changed a lot. Not on a computer that can run it? Send a screenshot of your character screen (press `C`) instead.
+
 ### Quick test
 
 Ask: `Without searching the web, which of my files covers Freythorn, and what do I get there?`
@@ -168,7 +182,8 @@ Not on Windows, or no Build File? Skip this. The coach will tell you what to pic
 | Hover an item, press `Ctrl+C`, paste it | Wear it, check its price, or break it down |
 | `45x Exalted Orb, 3 divine` | What it's worth |
 | `I keep dying to Count Geonor` | The fix, starting with the cheapest |
-| `Check my build` with a Path of Building code | What's different from your guide, most important first. (Path of Building is a free planner. Ask `Help me get my build code`) |
+| `Check my build` with a Path of Building code | What's different from your guide, most important first. See [Send your whole character](#already-playing-send-your-whole-character) |
+| `Export my build` | The steps to get that code |
 | A screenshot | It reads it |
 | `Save` | Your updated character file |
 

@@ -58,6 +58,10 @@ PoB2 is a different program from the Path of Exile 1 version, and builds don't c
 
 Only have a `.build`? Put it in the BuildPlanner folder, then in PoB2's **In-game build planner** section use **Import Tree** and **Import Skills**.
 
+**Send your whole character: do C, then D.**
+
+This is the quickest way to show the coach everything: gear, gems and passives in one code. Nothing in the game itself exports your character, so Path of Building 2 does it.
+
 **C. Your character into PoB2**
 1. New build > **Import/Export Build** > **Character Import** > **Authorize with Path of Exile**. Your browser opens the official site. Sign in only there.
 2. Pick your league and character.
@@ -67,6 +71,8 @@ Only have a `.build`? Put it in the BuildPlanner folder, then in PoB2's **In-gam
 **D. PoB2 to Claude**
 1. **Import/Export Build** > **Build Sharing** > **Generate** > **Copy**.
 2. Paste the code in chat, or save it as a `.txt` file and attach it. A file is safer, because a cut-off code can't be read.
+
+The coach then runs `show` on your code, and `diff` against the guide's Build File for your stage. That compares skills and gear. To compare passives too, see the limits under "The helper tool".
 
 **E. PoB2 to the game**
 
