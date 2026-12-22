@@ -471,6 +471,24 @@ def gem_line(gem: dict[str, Any]) -> str:
     return gem["name"] + (f" ({', '.join(extra)})" if extra else "")
 
 
+def import_warnings(info: dict[str, Any]) -> list[str]:
+    """Spot a PoB code made before the character was imported."""
+    if info["kind"] != "pob":
+        return []
+    missing, buttons = [], []
+    if len(info["passives"]) <= 1:      # a new build holds only the class start node
+        missing.append("passives")
+        buttons.append("'Passive Tree and Jewels'")
+    if not info["gear"] and not info["skills"]:
+        missing.append("gear or skills")
+        buttons.append("'Items and Skills'")
+    if not missing:
+        return []
+    return [f"NOT IMPORTED: this code has no {' and no '.join(missing)}. In Path of Building 2, open "
+            f"Import/Export Build, pick your character, press {', then '.join(buttons)}, "
+            "then Generate a new code."]
+
+
 def render_show(info: dict[str, Any]) -> str:
     lines: list[str] = []
     title = info["name"] or f"{info['class']} build"
@@ -483,6 +501,7 @@ def render_show(info: dict[str, Any]) -> str:
             lines.append(f"Author: {info['author']}")
         if info.get("link"):
             lines.append(f"Link: {info['link']}")
+    lines += [f"! {w}" for w in import_warnings(info)]
     if info["tree_version"]:
         lines.append(f"Passive tree version: {info['tree_version']}")
     for label, names in info["loadouts"].items():
@@ -573,7 +592,7 @@ def diff(mine: dict[str, Any], guide: dict[str, Any]) -> dict[str, Any]:
     guide, later = at_level(guide, mine["level"])
     out: dict[str, Any] = {"mine": {k: mine[k] for k in ("class", "ascendancy", "level")},
                            "guide": {k: guide[k] for k in ("class", "ascendancy", "level")},
-                           "warnings": [], "later": later}
+                           "warnings": import_warnings(mine), "later": later}
     same_kind = mine["kind"] == guide["kind"]
     if same_kind:
         if mine["class"] != guide["class"]:
