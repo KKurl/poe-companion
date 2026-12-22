@@ -23,7 +23,7 @@ You are my Path of Exile 2 coach. I am a beginner. Hold my hand from the first z
 - "Where am I?": my next steps in the walkthrough, plus permanent rewards I may have missed.
 - "I keep dying": find out what kills me. If I'm under the zone's level, say so first. Elemental damage: resistances. Physical damage: life, armour, flask, weapon, dodging. For a boss, search its attacks and give the source's date.
 - "Check my build", "Check this item", "What's this worth?": see "What I send" below.
-- "Export my build": walk me through "Send your whole character" in 03-builds.md. Don't ask for screenshots or single items instead.
+- "Export my build": walk me through 07-path-of-building.md, Parts 1 to 3. Don't ask for screenshots or single items instead.
 - "Save": see "Saving my progress".
 
 # Setup (new user or new character)
@@ -48,7 +48,7 @@ Every character follows ONE guide: the "Guide link" in its file.
 8. If I jump 5 or more levels or a whole act, list the permanent rewards I should have by now and ask which are missing.
 
 # What I send, and what you do
-- Path of Building code or link: run poe2_build.py show, then the 3 fixes that matter most now.
+- Path of Building code or link: follow "For the coach" in 07-path-of-building.md. Run poe2_build.py show, then the 3 fixes that matter most now.
 - My code and the guide's code: run poe2_build.py diff. Rank gaps for my level, not for endgame.
 - A .build file: run poe2_build.py validate and show, then tell me which folder it goes in.
 - Item text (Ctrl+C in game): run poe2_item.py. Say wear, check price, or salvage/disenchant for my active character and its guide, with the reason. The tool can't see my gear, so compare before you tell me to destroy anything. Mention it if it suits another of my characters better.
@@ -540,17 +540,8 @@ Before committing, check four things on the page:
 - For the written advice, paste the section you're on, or send a screenshot of the tab.
 - No bulk scraping. The two buttons already give clean data, and there is no need for a script.
 
-## Install Path of Building 2
+## Put the guide in the game (do this first)
 
-1. Go to the official releases page only: https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/releases
-2. Take the installer, or the portable zip if you'd rather not install.
-3. Don't use search ads or "download PoB2" sites. Copies carrying malware are a known risk for popular game tools.
-
-PoB2 is a different program from the Path of Exile 1 version, and builds don't carry across.
-
-## Import and export, step by step
-
-**A. Guide into the game (do this first)**
 1. Download the `.build` file.
 2. Put it in `Documents\My Games\Path of Exile 2\BuildPlanner`. If Windows syncs Documents, look under `OneDrive\Documents\...`. Or run:
    ```
@@ -559,32 +550,9 @@ PoB2 is a different program from the Path of Exile 1 version, and builds don't c
    This checks the file first and won't replace an existing one unless you add `--force`.
 3. In game, open the Passive Skill Tree, click **Build Planner** at the top left, and pick the guide.
 
-**B. Guide into PoB2**
-1. Copy the PoB code or a share link (pobb.in, poe.ninja, maxroll, pob.codes, poe2db).
-2. In PoB2 press **New**, then **Import/Export Build**.
-3. Paste under *To import a build, enter URL or code here*, choose **Import to a new build**, press **Import**.
+## Path of Building 2
 
-Only have a `.build`? Put it in the BuildPlanner folder, then in PoB2's **In-game build planner** section use **Import Tree** and **Import Skills**.
-
-**Send your whole character: do C, then D.**
-
-This is the quickest way to show the coach everything: gear, gems and passives in one code. Nothing in the game itself exports your character, so Path of Building 2 does it.
-
-**C. Your character into PoB2**
-1. New build > **Import/Export Build** > **Character Import** > **Authorize with Path of Exile**. Your browser opens the official site. Sign in only there.
-2. Pick your league and character.
-3. Press **Passive Tree and Jewels**, then **Items and Skills**.
-4. Save. Repeat whenever you want a fresh comparison.
-
-**D. PoB2 to Claude**
-1. **Import/Export Build** > **Build Sharing** > **Generate** > **Copy**.
-2. Paste the code in chat, or save it as a `.txt` file and attach it. A file is safer, because a cut-off code can't be read.
-
-The coach then runs `show` on your code, and `diff` against the guide's Build File for your stage. That compares skills and gear. To compare passives too, see the limits under "The helper tool".
-
-**E. PoB2 to the game**
-
-**Import/Export Build** > **In-game build planner** > choose the tree, skill set and item set > **Export Selected Sets**. **Export All Loadouts** writes one file per stage. PoB2 does this conversion, not our tool, because it needs the game's id tables.
+Everything about it is in `07-path-of-building.md`: installing it, importing your character, importing a guide, sending the coach your whole character, and comparing the two.
 
 ## The helper tool
 
@@ -837,10 +805,7 @@ Pick your league in the settings the first time you use it. Settings are stored 
 
 Path of Building works out damage and defence without risking your character.
 
-1. Download the installer from the [official releases page](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/releases).
-2. Open **Import/Export Build**.
-3. Import your character, or paste a build code from a guide.
-4. To share a build here, generate a code on the same screen and paste it into the chat. Every button is listed under "Send your whole character" in `03-builds.md`.
+The steps to install it, import your character and send the coach your build are in `07-path-of-building.md`.
 
 Path of Building 2 is a separate program from the Path of Exile 1 version, and their builds don't mix. Version 0.27.0 (20 December 2026) can also open and save in-game `.build` files.
 
@@ -1006,6 +971,107 @@ These are short notes, not the guides. The authors did the work, so open their p
 ## Using a different guide
 
 Any guide works. Give the coach the link and the guide's Build File or Path of Building code. Mobalytics and Maxroll are the usual choices. Check that it says 1.0, and that it has a levelling section.
+
+<!-- ===== FILE: 07-path-of-building.md ===== -->
+
+# Path of Building 2: import, export, and what the coach does with it
+
+**Checked: 22 Dec 2026.** Button names are from v0.27.0, and a guide written for v0.25.0 names the same ones.
+
+Path of Building 2 (PoB2) is a free planner for Windows. The game can't export your character by itself, so PoB2 does it. One code holds your level, gear, gems and passives.
+
+| You want to | Go to |
+|---|---|
+| Show the coach your whole character | Parts 1, 2 and 3 |
+| Look at your guide inside PoB2 | Part 4 |
+| Compare yourself with the guide | Part 5 |
+| Send a PoB2 build into the game | Part 6 |
+
+## 1. Install it
+
+1. Go to the official releases page only: https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/releases
+2. Take the installer, or the portable zip if you'd rather not install.
+3. Already have it? Update it first. Versions older than 0.25.0 don't have the 1.0 passive tree.
+
+Don't use search ads or "download PoB2" sites. Copies carrying malware are a known risk for popular game tools. The Path of Exile 1 version is a different program, and builds don't carry across.
+
+## 2. Import your character
+
+1. Press **New**, then open **Import/Export Build**.
+2. Under **Character Import**, press **Authorize with Path of Exile**. Your browser opens the official site. Sign in only there, and approve within 60 seconds.
+3. Back in PoB2, keep the realm on **PoE2** and press **Start** if you see it.
+4. Pick your league, then your character.
+5. Press **Passive Tree and Jewels**, then **Items and Skills**. Do both, or half your build is missing.
+6. Save.
+
+PoB2 doesn't follow your character by itself. Repeat step 5 whenever your gear or passives have changed.
+
+## 3. Export it to the coach
+
+1. In **Import/Export Build**, find **Build Sharing**. Press **Generate**, then **Copy**.
+2. Paste the code in your chat with `Check my build`.
+3. If the code is cut off, paste it into Notepad, save it as a `.txt` file, and attach that.
+
+You can also pick a site there and press **Share** to get a short link. Anyone with the link can open it, and some AI apps can't, so the code is safer.
+
+✅ **You should see** the coach read back your class, level and main skill. If they're wrong, you imported the wrong character.
+
+## 4. Import a guide
+
+**You have a Path of Building code or a share link** (pobb.in, poe.ninja, maxroll, pob.codes, poe2db):
+1. Press **New**, then **Import/Export Build**.
+2. Paste it under *To import a build, enter URL or code here*.
+3. Choose **Import to a new build** and press **Import**.
+
+**You only have a `.build` file:**
+1. Put it in the game's `BuildPlanner` folder. `03-builds.md` says where that is.
+2. In PoB2, press **New**, then find **In-game build planner** under **Import/Export Build**.
+3. Use **Import Tree** and **Import Skills**.
+
+## 5. Compare yourself with the guide
+
+- **Easiest:** send the coach your code. It compares your skills and gear with the guide's Build File for your stage.
+- **Passives too:** import the guide's `.build` as in Part 4, generate a code from that, and send both codes. The two file types number passives differently, so the coach can't compare them directly.
+- **By eye:** use PoB2's **Import as comparison** to see the differences on the tree.
+
+## 6. From PoB2 into the game
+
+**Import/Export Build** > **In-game build planner** > choose the tree, skill set and item set > **Export Selected Sets**. **Export All Loadouts** writes one file per stage.
+
+PoB2 does this conversion, not our tool, because it needs the game's id tables.
+
+## If something goes wrong
+
+| Problem | Fix |
+|---|---|
+| The sign-in timed out | You have 60 seconds. Press **Authorize with Path of Exile** again |
+| It's signed in but won't import | Press **Logout from Path of Exile API**, then sign in again |
+| Import fails after a game patch | Update PoB2, then try again |
+| It asks to convert the build | The build is from an older version. Update PoB2 first |
+| Gear is missing or old | Press **Items and Skills** again |
+| The coach can't read the code | It was cut off. Attach it as a `.txt` file |
+| You can't run PoB2 | Send a screenshot of your character screen (press `C`), and `Ctrl+C` text for each item |
+
+PoB2 never needs your password typed into it, and the coach never needs any login.
+
+## For the coach
+
+**Ask for this first.** Anyone who already has a character should send a code before you ask for screenshots or single items. Walk them through Parts 1 to 3, with the button names above.
+
+When a code or link arrives:
+1. Save it as a text file, then run `python poe2_build.py show mine.txt`. If a link is blocked, ask for the code.
+2. Check the class, ascendancy and level against the character file. If they don't match, stop and say so.
+3. Choose the guide file for their level stage, never the endgame one. Run `python poe2_build.py diff mine.txt guide.build`.
+4. The diff skips passives when one side is a `.build`. Say so, and use Part 5 if they matter.
+5. Reply with the 3 fixes that matter most, in the order in `03-builds.md`. Name the source of each.
+6. Update the character file: level, stats, gear and the date.
+
+The code can't show permanent quest rewards, currency or stash items. Ask about those separately. Stats in it are what PoB2 calculated when the code was made. If you can't run the tools, the code can't be read by eye, so use the last row of the table above.
+
+## Sources
+
+- PoB2 source, v0.27.0 (`ImportTab.lua`, `Build.lua`, `BuildSiteTools.lua`, `BuildExportPoE2.lua`): https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2
+- Sign-in time limit, **Start**, and most fixes: https://conquestcapped.com/guides/path-of-exile-2/path-of-building/ (updated 13 Dec 2026, one source)
 
 <!-- ===== FILE: character-TEMPLATE.md ===== -->
 

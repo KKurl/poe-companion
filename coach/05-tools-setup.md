@@ -66,10 +66,7 @@ Pick your league in the settings the first time you use it. Settings are stored 
 
 Path of Building works out damage and defence without risking your character.
 
-1. Download the installer from the [official releases page](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/releases).
-2. Open **Import/Export Build**.
-3. Import your character, or paste a build code from a guide.
-4. To share a build here, generate a code on the same screen and paste it into the chat. Every button is listed under "Send your whole character" in `03-builds.md`.
+The steps to install it, import your character and send the coach your build are in `07-path-of-building.md`.
 
 Path of Building 2 is a separate program from the Path of Exile 1 version, and their builds don't mix. Version 0.27.0 (20 December 2026) can also open and save in-game `.build` files.
 

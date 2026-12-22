@@ -9,6 +9,8 @@ The person here is usually a beginner who wants help with the game, not with cod
 - Save a Build File or build code they give you in `coach/` as `guide-NAME.build` or `guide-NAME.txt`.
 - Run tools from the repo root, such as `python coach/poe2_item.py item.txt`.
 
+- Already playing? Get their Path of Building 2 code before asking for screenshots. Steps for them and for you: `coach/07-path-of-building.md`. Save it as `coach/mine-NAME.txt`, which git ignores.
+
 ## If they ask you to change the kit
 - Everything in `coach/` must work when uploaded as loose files. Scripts are single files, Python 3.10+, standard library only.
 - After editing `coach/*.md` or the instructions, run `python coach/poe2_setup.py pack`, then `python -m unittest discover -s tests`.
