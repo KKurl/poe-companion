@@ -143,9 +143,10 @@ One code gives the coach all your gear, gems and passives, so you don't have to 
 
 1. Install it from the [official releases page](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/releases) only.
 2. Open it, press **New**, then **Import/Export Build**. Under **Character Import**, press **Authorize with Path of Exile**. Sign in on the official site within 60 seconds.
-3. Press **Start** if you see it, then pick your league and character. Press **Passive Tree and Jewels**, then **Items and Skills**.
-4. Under **Build Sharing**, press **Generate**, then **Copy**.
-5. Paste the code in your chat with `Check my build`. If it gets cut off, save it as a text file and attach that.
+3. Press **Start** if you see it, then pick your league and character.
+4. **Press both import buttons:** first **Passive Tree and Jewels**, then **Items and Skills**. Picking your character doesn't load it. These two buttons do.
+5. Check that PoB2 now shows your real level and gear. Only then, under **Build Sharing**, press **Generate**, then **Copy**.
+6. Paste the code in your chat with `Check my build`. If it gets cut off, save it as a text file and attach that.
 
 ✅ **You should see** your level, gear and skills read back, then the 3 fixes that matter most.
 
@@ -229,6 +230,7 @@ Some apps let the coach save the file itself. It will tell you when it has.
 | It mixes up my characters | Say `Switch to NAME`. Use one chat per character |
 | It forgot everything | You're outside the project, or you didn't save. Open the project, then say `My characters` |
 | It says it can't run the tools | Claude: check **Code execution** in Step 3A. Other apps: carry on, it can still read items |
+| It says my code is blank, or a level 1 character | You skipped an import button. Press **Passive Tree and Jewels**, then **Items and Skills**, then **Generate** a new code |
 | My Path of Building code "can't be read" | It was cut off. Save the whole code in a text file and attach that |
 | Prices look old | Ask `Search for today's price`. Always check before a trade |
 | The guide doesn't show in the game | Check the folder in Step 5. If you use OneDrive, look in `OneDrive\Documents\My Games\Path of Exile 2\BuildPlanner` |

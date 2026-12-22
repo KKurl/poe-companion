@@ -105,6 +105,34 @@ class Summary(unittest.TestCase):
         self.assertEqual(json.loads(run("show", MINE, "--json")[1])["level"], 24)
 
 
+class NotImported(unittest.TestCase):
+    """A code generated before the character was imported."""
+    TREE = '<Tree activeSpec="1"><Spec nodes="{}" treeVersion="1_0"/></Tree>'
+    SKILL = ('<Skills activeSkillSet="1"><SkillSet id="1"><Skill enabled="true">'
+             '<Gem nameSpec="Twister" level="7"/></Skill></SkillSet></Skills>')
+
+    def show(self, nodes, skills=""):
+        return run("show", "-", stdin='<PathOfBuilding2><Build className="Huntress" level="1"/>'
+                                      f"{self.TREE.format(nodes)}{skills}</PathOfBuilding2>")[1]
+
+    def test_blank_build_names_both_buttons(self):
+        out = self.show("50459")
+        self.assertIn("NOT IMPORTED", out)
+        self.assertIn("'Passive Tree and Jewels', then 'Items and Skills'", out)
+
+    def test_half_import_names_the_missed_button(self):
+        tree_only, items_only = self.show("1,2,3"), self.show("50459", self.SKILL)
+        self.assertIn("press 'Items and Skills'", tree_only)
+        self.assertNotIn("Passive Tree and Jewels", tree_only)
+        self.assertIn("press 'Passive Tree and Jewels'", items_only)
+        self.assertNotIn("Items and Skills", items_only)
+
+    def test_full_import_and_build_files_stay_quiet(self):
+        self.assertNotIn("NOT IMPORTED", self.show("1,2,3", self.SKILL))
+        for path in (MINE, PLAN):
+            self.assertNotIn("NOT IMPORTED", run("show", path)[1])
+
+
 class Diff(unittest.TestCase):
     def test_pob_against_pob(self):
         result = pb.diff(pb.load(str(MINE)), pb.load(str(GUIDE)))
