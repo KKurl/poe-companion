@@ -41,8 +41,7 @@ git push -u origin main
 
 **Automatic prices**
 1. Open **Actions > Update prices > Run workflow**. It saves `coach/prices.json`, then repeats every 6 hours. If the push step fails, allow write access under **Settings > Actions > General > Workflow permissions**.
-2. In your Claude project, choose **+ > GitHub**, pick this repo and its `coach` folder. Do this instead of uploading those files by hand, not as well. Your character files still go in by hand.
-3. Press **Sync now** when you want newer prices.
+2. Connect the repo to Claude: follow [3A-GitHub in START-HERE](START-HERE.md#3a-github-claude-with-your-own-github-copy). Do that instead of uploading those files by hand, not as well.
 
 **Sharing with friends:** make the repo public and send them the link. They start at `START-HERE.md`.
 

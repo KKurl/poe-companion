@@ -40,6 +40,7 @@ Pick **one**.
 | Your app | Go to | What you get |
 |---|---|---|
 | **Claude** (recommended) | [3A](#3a-claude) | Everything, including the build and item tools |
+| **Claude, with your own GitHub copy** | [3A-GitHub](#3a-github-claude-with-your-own-github-copy) | The same, plus prices that refresh by themselves |
 | **ChatGPT, paid** | [3B](#3b-chatgpt) | Everything the app allows |
 | **ChatGPT free, Gemini, or any other** | [3C](#3c-any-other-ai-one-file) | One file. Coaching and guides, without the tools |
 | **Claude Code, Codex, Cursor and similar** | [3D](#3d-coding-agents) | Everything, and it saves your progress by itself |
@@ -58,6 +59,32 @@ Pick **one**.
 ✅ **You should see** at least 11 files in the project, from `01-campaign-walkthrough` to `poe2_setup`.
 
 *If Claude refuses the files that end in `.py`, upload the rest. The coach still works, but it reads builds and items by eye.*
+
+### 3A-GitHub. Claude, with your own GitHub copy
+
+Only for people who have this kit in **their own** GitHub account. Everyone else, use 3A.
+No copy yet? See [README](README.md#put-it-on-your-own-github-optional) first, then come back.
+
+**First, connect GitHub to Claude (once)**
+1. Open [Claude's connectors page](https://claude.ai/customize/connectors), find **GitHub**, and connect it. Sign in to GitHub and click **Authorize**.
+2. Open the [Claude app on GitHub](https://github.com/apps/claude/installations/new) and pick your account.
+3. Choose **Only select repositories** and tick just this one. Don't choose **All repositories**, or Claude can also reach your other projects.
+4. Click the green **Install** or **Save** button at the bottom. It doesn't count until you do.
+
+✅ **You should see** Claude in [your installed apps](https://github.com/settings/installations). Click **Configure** there to check which repositories it can reach.
+
+**Then, make the project**
+1. In Claude, click **Projects**, then **New project**. Call it `PoE2 Coach`.
+2. Open [PASTE-INTO-INSTRUCTIONS.txt](PASTE-INTO-INSTRUCTIONS.txt), copy all of it into the project's instructions, and save.
+3. Next to the project's files, click **+**, then **GitHub**. Pick this repository and select the `coach` folder.
+4. Turn on **Code execution** as in 3A, number 7.
+5. Have a Build File? Upload it to the project by hand.
+
+✅ **You should see** the `coach` files in the project, including `prices.json`.
+
+- **Newer prices:** press **Sync now** on the repository. It doesn't sync by itself.
+- **It can't find the tools?** Upload the four files ending in `.py` from `coach` by hand.
+- **Your character files** are never on GitHub. Upload them to the project by hand.
 
 ### 3B. ChatGPT
 
@@ -180,6 +207,7 @@ Some apps let the coach save the file itself. It will tell you when it has.
 | Problem | Fix |
 |---|---|
 | It gives general advice and ignores my guide | Say `Lock on to my guide again`, with the link and the Build File |
+| Claude can't see my GitHub repository | The app isn't installed on it. Do numbers 2 to 4 under **connect GitHub** in 3A-GitHub |
 | It can't open the link | Normal for some pages. Attach the Build File, or a screenshot of the guide's tab for your level |
 | It mixes up my characters | Say `Switch to NAME`. Use one chat per character |
 | It forgot everything | You're outside the project, or you didn't save. Open the project, then say `My characters` |
@@ -204,4 +232,4 @@ Some apps let the coach save the file itself. It will tell you when it has.
 **Your own GitHub copy, with fresh prices.** See [README.md](README.md). You don't need it to play.
 
 **Checked:** 22 Dec 2026. Button names change, so if one looks different, pick the closest match.
-Claude: [projects](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects), [code execution](https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude). ChatGPT: [projects](https://help.openai.com/en/articles/10169521-projects-in-chatgpt). GitHub: [download](https://docs.github.com/en/get-started/start-your-journey/downloading-files-from-github). Game: [Build Planner](https://www.pathofexile.com/developer/docs/game).
+Claude: [projects](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects), [GitHub](https://support.claude.com/en/articles/10167454-use-the-github-integration), [code execution](https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude). ChatGPT: [projects](https://help.openai.com/en/articles/10169521-projects-in-chatgpt). GitHub: [download](https://docs.github.com/en/get-started/start-your-journey/downloading-files-from-github). Game: [Build Planner](https://www.pathofexile.com/developer/docs/game).
